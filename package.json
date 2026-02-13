@@ -1,0 +1,19 @@
+{
+  "name": "taller-typescript",
+  "version": "1.0.0",
+  "description": "Taller Básico–Intermedio de TypeScript De Alejo",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "ts-node"
+  },
+  "keywords": ["typescript", "taller"],
+  "author": "Darwing Andres",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
