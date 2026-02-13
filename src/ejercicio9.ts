@@ -3,4 +3,4 @@ function procesarNumero(numero: number, callback: (resultado: number) => void): 
     callback(multiplicado);
 }
 
-procesarNumero(5, resultado => console.log("Resultado:", resultado)); // 10
+procesarNumero(5, resultado => console.log("Resultado:", resultado));
